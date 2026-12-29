@@ -1,0 +1,19 @@
+# 工作台导出的班级备份、学生名单和个人资料
+数学馆-试用班-*.json
+数学馆-示例班-*.json
+backup.json
+*.csv
+*.xlsx
+*.xls
+*.pdf
+backups/
+private/
+
+# 本机配置和临时文件
+.env
+.env.*
+.review/
+tmp/
+Thumbs.db
+Desktop.ini
+.DS_Store
